@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+langchain-openai
+langchain-huggingface
+langchain-qdrant
+qdrant-client
+langchain-core
+requests
+python-dotenv
